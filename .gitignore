@@ -1,0 +1,13 @@
+# Xcode
+DerivedData/
+build/
+
+# CocoaPods
+Pods/
+
+# macOS
+.DS_Store
+
+# User settings
+*.xcuserstate
+xcuserdata/
